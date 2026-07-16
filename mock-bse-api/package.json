@@ -1,0 +1,17 @@
+{
+  "name": "mock-bse-api",
+  "version": "1.0.0",
+  "description": "Simulates the BSE Exchange API (clients/trades, slow + flaky) and the internal application API (employees/mappings, instant + reliable).",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0"
+  }
+}
